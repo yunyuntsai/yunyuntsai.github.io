@@ -744,3 +744,9 @@ a.essay-index-item:hover { background: var(--accent-tint); text-decoration: none
   color: var(--text-muted); font-style: italic;
 }
 .essay-intro-en { font-family: var(--font-body); font-size: .9rem; margin-top: -18px; }
+[data-theme="dark"] .essay, [data-theme="dark"] .essay-index-card {
+  --text: #000; --text-dark: #000; --text-muted: #666;
+  --accent-text: #237769; --accent-tint: #edf5f2;
+  --rule: #e5e5e5;
+  color: var(--text);
+}
